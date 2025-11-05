@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>我的網站</title>
+  <meta name="description" content="這是一個部署在 GitHub Pages 的極簡網站。">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <h1>你好，世界！</h1>
+      <nav>
+        <a href="#features">特色</a>
+        <a href="#contact">聯絡</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>這是可上線的最小版本</h2>
+      <p>放上品牌文案、CTA 與聯絡方式，就能開始收流量與驗證。</p>
+      <a class="btn" href="#contact">立即聯絡</a>
+    </section>
+
+    <section id="features" class="grid">
+      <article class="card">
+        <h3>超快上線</h3>
+        <p>純 HTML/CSS/JS，直接部署到 GitHub Pages。</p>
+      </article>
+      <article class="card">
+        <h3>免費 HTTPS</h3>
+        <p>GitHub Pages 自帶憑證，綁定網域也能自動簽發。</p>
+      </article>
+      <article class="card">
+        <h3>可擴充</h3>
+        <p>未來可搬到 Next.js、加入表單後端或資料庫。</p>
+      </article>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>聯絡我們</h2>
+      <p>此表單使用 <a href="https://formspree.io/" target="_blank" rel="noopener">Formspree</a> 轉寄到 Email（免後端）。</p>
+      <!-- 將 below 的 xxxxxxx 換成你的 Formspree 表單 ID -->
+      <form method="POST" action="https://formspree.io/f/xxxxxxx" class="form">
+        <label>您的 Email
+          <input name="email" type="email" required placeholder="you@example.com">
+        </label>
+        <label>訊息
+          <textarea name="message" rows="4" required placeholder="想聊什麼呢？"></textarea>
+        </label>
+        <button type="submit" class="btn">送出</button>
+      </form>
+      <p class="muted">＊若暫時沒有 Formspree，可把 action 改成 mailto:your@email。</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>© 2025 My Company · <a href="/privacy.html">隱私權政策</a></small>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
